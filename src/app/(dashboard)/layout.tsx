@@ -18,7 +18,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
       <div className="flex">
         <Sidebar sidebarOpen={sidebarOpen} />
 
-        <main className="flex-1">
+        <main className="flex-1 min-w-0">
           <Header
             sidebarOpen={sidebarOpen}
             setSidebarOpen={setSidebarOpen}

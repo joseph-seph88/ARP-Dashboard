@@ -12,7 +12,7 @@ export function Sidebar({ sidebarOpen }: SidebarProps) {
     <aside
       className={`
         ${sidebarOpen ? 'w-64' : 'w-0'}
-        bg-white border-r min-h-screen transition-all duration-300 overflow-hidden
+        bg-white border-r min-h-screen transition-all duration-300 overflow-hidden flex-shrink-0
       `}
     >
       <div className="w-64 p-4">
